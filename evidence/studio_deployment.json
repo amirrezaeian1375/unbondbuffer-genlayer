@@ -1,0 +1,137 @@
+{
+  "evidence_type": "live_genlayer_studio_deployment",
+  "network": {
+    "name": "GenLayer Studio (Studionet)",
+    "chain_id": 61999,
+    "rpc_url": "https://studio.genlayer.com/api",
+    "explorer_base_url": "https://explorer-studio.genlayer.com"
+  },
+  "contract": {
+    "name": "UnbondBuffer",
+    "source_path": "contracts/unbondbuffer.py",
+    "source_sha256_lf": "90ebae3ace966550c14eda7001dcb9f662bf9943fcf6389a7ba751569ba4239d",
+    "genvm_header": "v0.4.0",
+    "depends": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0",
+    "address": "0x138Af5b8ef45D39c39a23F7497b43feDc9406F2b",
+    "explorer_contract_url": "https://explorer-studio.genlayer.com/address/0x138Af5b8ef45D39c39a23F7497b43feDc9406F2b",
+    "deployer": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f"
+  },
+  "transactions": [
+    {
+      "step": "deploy",
+      "action": "Deploy UnbondBuffer contract",
+      "tx_hash": "0xd334437a7ddfbfa4c9f9a34e2610c7fa9f38b3a09df9c41594ec111c862f4325",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xd334437a7ddfbfa4c9f9a34e2610c7fa9f38b3a09df9c41594ec111c862f4325",
+      "status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "register_network_celestia",
+      "action": "register_network('celestia', 'Celestia', 'https://celestiaorg.github.io/celestia-app/parameters_v12.html')",
+      "tx_hash": "0xdeca1161d909f92eda58d4b5268fcd9ed710d24322efeaa60558e922c55a944a",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xdeca1161d909f92eda58d4b5268fcd9ed710d24322efeaa60558e922c55a944a",
+      "status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "register_network_polkadot",
+      "action": "register_network('polkadot', 'Polkadot', 'https://developers.polkadot.com/wiki/learn/how-to/polkadot-vs-kusama/')",
+      "tx_hash": "0x9de0e629b958627ffc95c1c0f3433ceeb4afa689d85e7663d5a08f469d45cab9",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x9de0e629b958627ffc95c1c0f3433ceeb4afa689d85e7663d5a08f469d45cab9",
+      "status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "audit_reserve_0_covered",
+      "action": "audit_reserve('celestia', 400000, 1000, 10, 504)",
+      "tx_hash": "0x2e55964fd79dd13da4056c94c671167931ead98a1d1b39164bdc29706081289f",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x2e55964fd79dd13da4056c94c671167931ead98a1d1b39164bdc29706081289f",
+      "status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "audit_reserve_1_under_reserved",
+      "action": "audit_reserve('polkadot', 500000, 1000, 10, 720)",
+      "tx_hash": "0xf4a033531d8143863eedcd0ce0f614ade10c8789c9f30a31409c3eb042e200bf",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xf4a033531d8143863eedcd0ce0f614ade10c8789c9f30a31409c3eb042e200bf",
+      "status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE"
+    }
+  ],
+  "verified_onchain_reads": {
+    "get_network_count": 2,
+    "get_network_celestia": {
+      "docs_url": "https://celestiaorg.github.io/celestia-app/parameters_v12.html",
+      "network_id": "celestia",
+      "network_name": "Celestia",
+      "registrant": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f"
+    },
+    "get_network_polkadot": {
+      "docs_url": "https://developers.polkadot.com/wiki/learn/how-to/polkadot-vs-kusama/",
+      "network_id": "polkadot",
+      "network_name": "Polkadot",
+      "registrant": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f"
+    },
+    "get_audit_count": 2,
+    "audit_0": {
+      "is_reserve_safe": true,
+      "data": {
+        "base_reserve_units": 337000,
+        "caller": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+        "coverage_bps": 10790,
+        "cushion_units": 33700,
+        "docs_url": "https://celestiaorg.github.io/celestia-app/parameters_v12.html",
+        "hourly_redemption_units": 1000,
+        "id": 0,
+        "liquid_reserve_units": 400000,
+        "lockup_excess_hours": 0,
+        "max_lockup_hours": 504,
+        "network_id": "celestia",
+        "network_name": "Celestia",
+        "published_unbonding": {
+          "found": true,
+          "unbonding_hours": 337
+        },
+        "required_reserve_units": 370700,
+        "reserve_safe": true,
+        "runway_hours": 400,
+        "safety_cushion_pct": 10,
+        "shortfall_units": 0,
+        "supporting_quote": "staking.UnbondingTime 1213200 (337 hours) Duration of time for unbonding in seconds.",
+        "surplus_units": 29300,
+        "unbonding_hours": 337,
+        "verdict": "COVERED"
+      }
+    },
+    "audit_1": {
+      "is_reserve_safe": false,
+      "data": {
+        "base_reserve_units": 672000,
+        "caller": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+        "coverage_bps": 6764,
+        "cushion_units": 67200,
+        "docs_url": "https://developers.polkadot.com/wiki/learn/how-to/polkadot-vs-kusama/",
+        "hourly_redemption_units": 1000,
+        "id": 1,
+        "liquid_reserve_units": 500000,
+        "lockup_excess_hours": 0,
+        "max_lockup_hours": 720,
+        "network_id": "polkadot",
+        "network_name": "Polkadot",
+        "published_unbonding": {
+          "found": true,
+          "unbonding_hours": 672
+        },
+        "required_reserve_units": 739200,
+        "reserve_safe": false,
+        "runway_hours": 500,
+        "safety_cushion_pct": 10,
+        "shortfall_units": 239200,
+        "supporting_quote": "Unbonding and slash defer: 28 days",
+        "surplus_units": 0,
+        "unbonding_hours": 672,
+        "verdict": "UNDER_RESERVED"
+      }
+    }
+  }
+}
